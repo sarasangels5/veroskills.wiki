@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    #customers {
+      font-family: Arial, Helvetica, sans-serif; 
+      border-collapse: collapse;
+      width: 100%;
+    }
+    #customers td, #customers th { 
+      border: 1px solid grey; 
+      padding: 8px;
+    }
+    #customers tr:nth-child(even){
+      background-color: white;
+    }
+    #customers tr:hover {
+      background-color: white;
+    }
+    #customers th { 
+      padding-top: 12px; 
+      padding-bottom: 12px; 
+      text-align: left; 
+      background-color: purple; 
+      color: pink;
+    }
+  </style>
+</head>
+<body>
+  <table id="customers" border="2">
+    <tr>
+      <th colspan="8"> fairy game</th>
+
+    </tr>
+      <tr>
+    <th colspan="1">
+      maps<th/>
+      <th/>
+      
+
+      <tr>
+        <td colspan="3">Treetops</td>
+      <tr>
+     <td colspan="4">garden</td>
+     
+    <tr>
+     <td colpan="4"> waterfall<td/>
+               <tr/>
+    
+     <tr>
+    <th colspan="8">
+      names<th/>
+              <tr/>
+
+       <tr>
+    <td colspan="2"> clare<td/>
+                <tr/>
+
+    <tr>
+    <td colspan="2"> 
+      tinker<td/>
+                <tr/>
+
+      <tr>
+      <td colspan="2">
+        bella<td/>
+               <tr/>
+    
+    <!-- Add more rows with <tr> and cells with <td> or <th> here -->
+  </table>
+</body>
+</htmC<>
